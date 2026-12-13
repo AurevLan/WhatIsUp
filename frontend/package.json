@@ -36,7 +36,7 @@
     "vue3-apexcharts": "^1.11.1"
   },
   "devDependencies": {
-    "@capacitor/cli": "^8.5.2",
+    "@capacitor/cli": "^8.7.1",
     "@eslint/js": "^10.0.0",
     "@vitejs/plugin-vue": "^6.0.9",
     "@vue/test-utils": "^2.5.1",
